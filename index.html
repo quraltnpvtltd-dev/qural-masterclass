@@ -278,6 +278,14 @@ section{padding-block:clamp(60px,8vw,96px)}
 .mb .x{position:absolute;top:12px;right:14px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#bdb2b4;font-size:26px;line-height:1;cursor:pointer}
 .mb .x:hover{color:#fff}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+
+/* v4: hex grid only on the hero + register sections; every other section is a flat solid colour */
+.red{background:#ee3543;overflow:visible}
+.red::before,.red::after{display:none}
+.blk{background:#000;position:relative}
+.db,.red .db{background:#fff;color:var(--ink)}
+.db{background:var(--red);color:#fff}
+.red .db{background:#fff;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -342,7 +350,7 @@ section{padding-block:clamp(60px,8vw,96px)}
   <p class="bridge">All of this has to fit inside one tower, at the same time. So what happens when two disciplines need the same space? <em>In this masterclass, you’ll see exactly that on one simple building, one part at a time.</em></p>
 </div></section>
 
-<section class="fx" id="industry"><div class="w">
+<section class="blk" id="industry"><div class="w">
   <div class="hd"><h2 class="h2">Buildings like this are going up everywhere.</h2></div>
   <div class="tiles t3">
     <div class="stat"><div class="sn">Rs. 12.2<small>lakh crore</small></div><p>Capital investment outlay for infrastructure in India’s Union Budget 2026-27.</p></div>
@@ -362,7 +370,7 @@ section{padding-block:clamp(60px,8vw,96px)}
   </div>
 </div></section>
 
-<section class="fx" id="days"><div class="w">
+<section class="blk" id="days"><div class="w">
   <div class="hd"><h2 class="h2">Two days. One building.<br>A clear picture of the industry.</h2>
   <p class="lead">Day 1 shows how a building comes together. Day 2 shows how AI helps the team.</p></div>
   <div class="dy">
